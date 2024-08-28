@@ -1,0 +1,36 @@
+.App {
+    font-family: sans-serif;
+    text-align: center;
+  }
+  
+  .parent {
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  
+  .clear {
+    margin-left: 10px;
+  }
+  
+  .op-display {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+    flex-direction: column;
+  }
+  
+  .op-display li {
+    display: flex;
+    flex-direction: column;
+  }
+  .holder {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
