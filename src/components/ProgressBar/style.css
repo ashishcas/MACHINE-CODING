@@ -1,0 +1,13 @@
+.nested-checkboxes-wrapper {
+  font-family: sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100vw;
+}
+
+.checkbox-node {
+  padding-left: 20px;
+  font-size: 18px;
+}

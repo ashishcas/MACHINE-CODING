@@ -38,3 +38,7 @@
 div{
    font-size: 1rem;
 }
+
+.center{
+ margin: 0 auto;
+}

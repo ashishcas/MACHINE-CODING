@@ -1,0 +1,35 @@
+body {
+    font-family: sans-serif;
+  }
+  
+  table {
+    border-collapse: collapse;
+    font-size: 14px;
+  }
+  
+  td,
+  th {
+    padding: 4px;
+    border-bottom: 1px solid #ddd;
+    text-align: start;
+    cursor: pointer;
+  }
+  
+  th {
+    vertical-align: top;
+  }
+.data_wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pagination {
+  display: flex;
+  margin: 20px;
+  justify-content: space-between;
+  align-items:  center;
+}
+p {
+  margin: 5px;
+}

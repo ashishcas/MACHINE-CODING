@@ -9,7 +9,7 @@ const Folder = function ({ data }) {
   if (!data?.hasFolder) {
     return (
       <>
-        <span style={{ display: "block" }}>{data?.name}</span>
+        <span style={{ display: "block", fontSize: "16px" }}>{data?.name}</span>
         <br />
       </>
     );
@@ -22,6 +22,7 @@ const Folder = function ({ data }) {
           onClick={() => {
             setExpand(!expand);
           }}
+          style={{ fontSize: "20px" }}
         >
           {data.name}
         </span>

@@ -6,7 +6,6 @@ import {
   Route,
 } from "react-router-dom";
 import './index.css';
-import App from './App';
 import reportWebVitals from './reportWebVitals';
 import { 
   NestedFolder, 
@@ -15,15 +14,28 @@ import {
   LinkPreviewer, 
   Operation,
   NestedFolderAdvance,
-  Timer
+  Timer,
+  Stepper,
+  AnalogClock,
+  DataTable,
+  HungerBox,
+  DiceRoller,
+  NestedCheckboxes,
+  ProgressBar
 } from './components';
 
+
 import Parent from './components/useEffecttesting';
+import RouteLauncher from './RouteLauncher';
 
 const router = createBrowserRouter([
   {
     path: "/",
-    element: <App />,
+    element: <RouteLauncher />
+  },
+  {
+    path: "/analog",
+    element: <AnalogClock />,
   },{
     path: "/nested-folder",
     element: <NestedFolder />,
@@ -50,14 +62,40 @@ const router = createBrowserRouter([
     path: "/timer",
     element: <Timer />,
   },
+  {
+    path: "/stepper",
+    element: <Stepper />,
+  },
+  {
+    path: "/clock",
+    element: <AnalogClock />,
+  },
+  {
+    path: "/datatable",
+    element: <DataTable />,
+  },
+  {
+    path: "/hungerbox",
+    element: <HungerBox />,
+  },
+  {
+    path: "/dice-roller",
+    element: <DiceRoller />,
+  },
+  {
+    path: "/nested-checkboxes",
+    element: <NestedCheckboxes />,
+  },
+  {
+    path: "/progress-bar",
+    element: <ProgressBar />,
+  },
   
 ]);
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
-  <React.StrictMode>
       <RouterProvider router={router} />
-  </React.StrictMode>
 );
 
 // If you want to start measuring performance in your app, pass a function

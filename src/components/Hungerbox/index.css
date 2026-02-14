@@ -1,0 +1,83 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+.accordion-icon {
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  display: inline-block;
+  height: 8px;
+  width: 8px;
+  margin-right: 10px;
+  pointer-events: none;
+  transform: translateY(-2px) rotate(45deg);
+  transition: transform 0.3s ease;
+}
+
+.accordion-icon--rotated {
+  transform: translateY(2px) rotate(-135deg);
+}
+
+.wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 2rem;
+}
+
+.accordion {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 600px;
+  margin-top: 4rem;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+.accordion-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1rem;
+  transition: background-color 0.2s ease;
+}
+
+.accordion-item:not(:first-child) {
+  border-top: 1px solid #e0e0e0;
+}
+
+.accordion-item-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 1rem;
+  text-align: left;
+  width: 100%;
+  padding: 0.5rem 0;
+  transition: background-color 0.2s ease;
+}
+
+.accordion-item-title:hover {
+  background-color: #efefef;
+  border-radius: 4px;
+}
+
+.accordion-item:hover{
+    background-color: #efefef;
+  border-radius: 4px;
+}
+.accordion-item-contents{
+    cursor: pointer;
+}
